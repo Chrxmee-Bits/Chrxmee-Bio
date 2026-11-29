@@ -7,7 +7,7 @@
 the most goated vibe coder of the century (totally)
 
 i make, weird shit dawg. like really weird shit.
-sometimes its useful, like my discord bot chrxmaticc ai.
+sometimes its useful, like my discord bot chromed. which isn’t on top.gg anymore.
 
 ## what I do when coding.
 
@@ -34,9 +34,14 @@ also! i am a chronically online american. yes american. and me personally i thin
 
 Node.js, a bit of HTML and 10% of CSS.
 
+## what I made
+i have made [chromaticc](https://im.selfbotting.wtf), a link in bio website. I also have made [chromed](https://discord.com/oauth2/authorize?client_id=1540000638661042326), a discord bot that’s underground, I also made a sb (selfb) in discord. aka called [chrm](https://larpcity.shop) and u can see all my bullshit here!
+
 ## links (to my shit)
 
-- My Discord Server: [Chrxmaticc's Creations](https://discord.gg/Jx77DaCDnt)
-- Roblox: [Chrxmee_Midnightt](https://www.roblox.com/users/5635949745/profile)
-- MP4 Website: [MP4 Player](https://chrxmee-mp4-player.vercel.app)
+- My Discord Server: [chromed x chromaticc](https://discord.gg/Jx77DaCDnt)
+- Discord: [chrome](https://discord.com/users/1527403360880431275)
+- Chrm: [Chrm SB](https://larpcity.shop)
+- Chromed: Website later. [Add to a server](https://discord.com/oauth2/authorize?client_id=1540000638661042326)
+- Chromaticc [Website](https://im.selfbotting.wtf)
 
